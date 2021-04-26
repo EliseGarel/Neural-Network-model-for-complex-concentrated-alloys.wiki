@@ -1,3 +1,6 @@
+## Modules 
+First, the different modules used for main programs are described. 
+
 ### ``model_fit module``
 
 This Python module contains a fonction that allows to create and train a regression model of which parameters are chosen previously.
@@ -23,6 +26,11 @@ It return the x and y values used fit train and test. The best model is saved in
 
 ``regression`` calls ``get_model`` with the arguments: shape, nb_layers, list_neurones, output_neurones, list_act, f_opt, crit_loss, list_metrics. It return the neural network model.  
 
+### ``fidle``
+
+## Main programs
+
+The main programs are given through notebooks in the repository, with the printed main results.
 ### ``Bets_network``
 
 ### ``Regression_databases``
