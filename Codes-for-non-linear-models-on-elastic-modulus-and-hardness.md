@@ -26,7 +26,8 @@ It return the x and y values used fit train and test. The best model is saved in
 
 ``regression`` calls ``get_model`` with the arguments: shape, nb_layers, list_neurones, output_neurones, list_act, f_opt, crit_loss, list_metrics. It return the neural network model.  
 
-### ``fidle``
+### ``pwk``
+Originally developed by [Jean-Luc Parouty](https://gricad-gitlab.univ-grenoble-alpes.fr/talks/fidle) for displaying result of training and testing evaluations of a neural network
 
 ## Main programs
 
