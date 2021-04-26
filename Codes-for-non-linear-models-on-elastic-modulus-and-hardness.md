@@ -1,6 +1,6 @@
 ### ``model_fit module``
 
-This Python module contains a fonction that allows to create and train a regression model of which parameters are chosen previously.\
+This Python module contains a fonction that allows to create and train a regression model of which parameters are chosen previously.
 It contains: 
 ``regression``: list of arguments must contain : 
 - filename : allow to read the database file
