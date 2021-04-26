@@ -9,5 +9,5 @@ This database were obtained through a high-throughput method that allows to unif
 ## Reprository content
 In this repository, you will find the descriptions of the databases (theses databases will be available soon, after future publications), as well as a description of the different Python and Matlab codes used to establish models.
 
-The databases : 
-The codes: 
+[The databases](https://github.com/EliseGarel/Neural-Network-model-for-complex-concentrated-alloys/wiki/Codes-for-non-linear-models-on-elastic-modulus-and-hardness)
+The codes
