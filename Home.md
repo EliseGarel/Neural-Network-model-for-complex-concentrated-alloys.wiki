@@ -2,7 +2,7 @@ Welcome to the Neural-Network-model-for-complex-concentrated-alloys wiki!
 
 Co-author: Raphaël Boichot : https://github.com/Raphael-Boichot
 
-## Study aims
+## Study aims: Combinatorial design of complex concentrated alloys: a rational approach in thin film
 The content of this repository is developed in order to find non linear models linking the compositions and the properties of complex concentrated alloys or of High Entropy Alloy, based on an experimental database. 
 This database were obtained through a high-throughput method that allows to uniformly screen a composition space. The raw data obtained are then analyzed and corrected to obtain the best possible data set.
 
